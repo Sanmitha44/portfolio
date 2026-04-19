@@ -1,0 +1,120 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sanmitha Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+    <!-- FAVICON -->
+    <link rel="icon" href="{% static 'fevicon.png' %}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2 onclick="scrollToSection('home')">Sanmitha</h2>
+    <ul>
+        <li onclick="scrollToSection('home')">Home</li>
+        <li onclick="scrollToSection('about')">About</li>
+        <li onclick="scrollToSection('projects')">Projects</li>
+        <li onclick="scrollToSection('contact')">Contact</li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+    <!-- LEFT -->
+    <div class="hero-left">
+        <h1>Hello, I'm <span>Sanmitha</span></h1>
+        <p>Data Science Student | Python Developer</p>
+
+        <div class="buttons">
+            <a href="{% static 'resume.pdf' %}" target="_blank">
+                <button>View Resume</button>
+            </a>
+
+            <button onclick="scrollToSection('projects')">
+                See My Work →
+            </button>
+        </div>
+
+        <p>Turning Data into Insights 🚀</p>
+    </div>
+
+    <!-- MIDDLE IMAGE -->
+    <div class="hero-middle">
+        <img src="{% static 'ai.png' %}" class="middle-img">
+    </div>
+
+    <!-- RIGHT PROFILE -->
+    <div class="hero-right">
+        <img src="{% static 'fevicon.png' %}" class="profile-img">
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <div class="about-card">
+
+        <img src="{% static 'fevicon.png' %}" class="about-img">
+
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>
+                I'm a Computer Science (Data Science) student with a strong passion for
+                data analytics, machine learning, and building real-world applications.
+
+                I enjoy turning complex data into meaningful insights and continuously
+                exploring new technologies to improve my skills.
+
+                I’m a quick learner, problem solver, and always excited to work on
+                innovative and impactful projects.
+            </p>
+
+            <div class="socials">
+                <a href="https://linkedin.com/in/sanmitha-2639a2299" target="_blank">LinkedIn</a>
+                <a href="https://github.com/Sanmitha44" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>My Work</h2>
+
+    <div class="project-grid">
+        <div class="card red">
+            <h3>Scholarship Hub</h3>
+            <p>Full-stack system with roles & applications</p>
+        </div>
+
+        <div class="card purple">
+            <h3>Amazon Clone</h3>
+            <p>Responsive UI using HTML & CSS</p>
+        </div>
+
+        <div class="card green">
+            <h3>Spotify Dashboard</h3>
+            <p>Data analytics using Django & Pandas</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: sanmithakulal@gmail.com</p>
+    <p>Phone: 8660682684</p>
+</section>
+
+<!-- JS -->
+<script src="{% static 'script.js' %}"></script>
+
+</body>
+</html>
